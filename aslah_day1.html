@@ -1,0 +1,179 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>شبیه‌ساز اصلح، روز ۱</title>
+<meta name="claude:search" content="آزمون تمرینی ۱۲ سؤالی روز ۱ برای آزمون اصلح آموزگاری. با حالت تمرین و آزمون زمان‌دار، پاسخ‌برگ، کارنامه و مرور غلط‌ها.">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;900&display=swap" rel="stylesheet"><style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+:root{
+ --bg:#f3f6f8;--surface:#fff;--surface2:#f7f9fa;--ink:#172b43;--muted:#718092;
+ --line:#e1e8ed;--navy:#172b43;--navy2:#203b58;--teal:#087e78;--teal2:#0b9a90;
+ --gold:#c9a45b;--goldbg:#fbf6eb;--green:#21845b;--red:#bd514e;
+ --shadow:0 18px 50px rgba(23,43,67,.08);--shadow2:0 7px 22px rgba(23,43,67,.06);
+ color-scheme:light;box-sizing:border-box
+}
+*{box-sizing:border-box}
+html{min-height:100%;background:var(--bg);scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:
+ radial-gradient(ellipse at 85% -10%,rgba(8,126,120,.12),transparent 35rem),
+ linear-gradient(180deg,#f8fafb 0%,var(--bg) 70%);
+ color:var(--ink);font:15px/1.9 Vazirmatn,Tahoma,sans-serif;-webkit-font-smoothing:antialiased}
+main{width:min(100% - 32px,900px);margin:0 auto;padding:24px 0 56px}
+.brandbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:26px}
+.brandmark{display:flex;align-items:center;gap:11px}
+.brandicon{width:44px;height:44px;border-radius:14px;background:linear-gradient(145deg,var(--teal),var(--navy));display:grid;place-items:center;color:#fff;font-size:21px;font-weight:900;box-shadow:0 8px 18px rgba(8,126,120,.2)}
+.brandname{font-weight:900;font-size:1rem;line-height:1.45}
+.brandname small{display:block;color:var(--muted);font-size:.72rem;font-weight:500}
+.brandtag{font-size:.75rem;color:var(--muted);border:1px solid var(--line);background:rgba(255,255,255,.7);padding:5px 12px;border-radius:30px}
+.hero{position:relative;overflow:hidden;border-radius:28px;background:linear-gradient(120deg,#14283f 0%,#1d4058 58%,#087e78 130%);color:#fff;padding:clamp(24px,5vw,42px);box-shadow:0 20px 42px rgba(23,43,67,.16);margin-bottom:22px}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.12);border-radius:50%;pointer-events:none}
+.hero:before{width:260px;height:260px;left:-85px;top:-135px}
+.hero:after{width:180px;height:180px;left:-45px;top:-95px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#e5cf9f;font-size:.78rem;font-weight:700;letter-spacing:.2px}
+.eyebrow:before{content:"";width:20px;height:2px;background:var(--gold);border-radius:4px}
+.hero h1{font-size:clamp(1.7rem,5vw,2.45rem);line-height:1.5;font-weight:900;margin:8px 0 4px;color:#fff}
+.hero p{margin:0;color:rgba(255,255,255,.72);font-size:.93rem}
+.hero-meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:23px}
+.meta-pill{border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);border-radius:11px;padding:7px 12px;font-size:.78rem;color:#f5f7f8}
+.section-label{display:flex;align-items:center;gap:10px;font-size:.92rem;font-weight:800;margin:25px 2px 13px}
+.section-label:before{content:"";height:19px;width:4px;background:var(--gold);border-radius:5px}
+.mode-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.mode-card{position:relative;overflow:hidden;text-align:right;border:1px solid var(--line);border-radius:21px;background:var(--surface);padding:22px;min-height:176px;box-shadow:var(--shadow2);display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.mode-card:after{content:"";position:absolute;width:110px;height:110px;border-radius:50%;left:-35px;bottom:-48px;background:var(--teal);opacity:.06}
+.mode-card.exam:after{background:var(--gold)}
+.mode-icon{width:43px;height:43px;border-radius:14px;display:grid;place-items:center;background:#e8f4f2;color:var(--teal);font-size:21px}
+.exam .mode-icon{background:var(--goldbg);color:#a27b34}
+.mode-title{font-size:1.05rem;font-weight:900}
+.mode-desc{font-size:.79rem;color:var(--muted);line-height:1.7}
+.mode-action{margin-top:auto;color:var(--teal);font-size:.8rem;font-weight:800}
+.exam .mode-action{color:#a27b34}
+.best-card{margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:17px;padding:15px 18px;box-shadow:var(--shadow2)}
+.best-card small{display:block;color:var(--muted);font-size:.76rem}
+.best-score{font-size:1.35rem;font-weight:900;color:var(--teal)}
+button{font:inherit;color:inherit;cursor:pointer;border:1px solid var(--line);background:var(--surface);border-radius:13px;padding:10px 16px;transition:.18s ease;-webkit-tap-highlight-color:transparent}
+button:hover:not(:disabled){border-color:var(--teal);transform:translateY(-1px);box-shadow:0 6px 16px rgba(23,43,67,.07)}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+button:disabled{opacity:.38;cursor:not-allowed}
+button.p{background:linear-gradient(120deg,var(--teal),#096b68);border-color:transparent;color:#fff;font-weight:800;box-shadow:0 7px 17px rgba(8,126,120,.18)}
+.examtop{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:2px 0 15px}
+.exitbtn{background:transparent;border-color:var(--line);color:var(--muted);font-size:.82rem}
+.mode-label{font-size:.82rem;font-weight:800;color:var(--teal)}
+.timer{direction:ltr;display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:12px;background:var(--goldbg);border:1px solid #eddfc0;color:#7e602a;font-weight:900;font-variant-numeric:tabular-nums}
+.timer:before{content:"◷";font-size:1rem}
+.progress-card{background:var(--surface);border:1px solid var(--line);border-radius:17px;padding:14px 17px;margin-bottom:15px;box-shadow:var(--shadow2)}
+.progress-head{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.78rem;color:var(--muted);margin-bottom:9px}
+.progress-head strong{color:var(--ink);font-weight:800}
+.progress-track{height:7px;background:#e9eef1;border-radius:20px;overflow:hidden}
+.progress-fill{height:100%;background:linear-gradient(90deg,var(--teal),#56b8aa);border-radius:20px}
+.q{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:clamp(19px,4vw,30px);box-shadow:var(--shadow);position:relative;overflow:hidden}
+.q:before{content:"";position:absolute;right:0;top:0;bottom:0;width:4px;background:linear-gradient(180deg,var(--teal),var(--gold))}
+.question-kicker{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:15px}
+.s{display:inline-flex;align-items:center;background:#eaf4f2;color:var(--teal);font-size:.78rem;font-weight:800;border-radius:30px;padding:5px 12px}
+.q h2{font-size:1.13rem;line-height:2.05;font-weight:700;margin:0 0 18px}
+details{background:var(--goldbg);border:1px solid #eee2c9;border-radius:14px;padding:11px 15px;margin:0 0 18px;color:var(--ink)}
+summary{font-weight:800;cursor:pointer;color:#80652f}
+details[open] summary{margin-bottom:8px}
+.o{display:flex;align-items:center;gap:13px;width:100%;text-align:right;margin:10px 0;padding:13px 15px;min-height:59px;border:1.5px solid var(--line);border-radius:15px;background:var(--surface2);line-height:1.85}
+.o i{flex:none;width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:#edf3f5;border:1px solid #dfe7eb;color:var(--navy);font-style:normal;font-weight:900}
+.o.sel{border:2px solid var(--teal);background:#edf7f5}
+.o.sel i{background:var(--teal);color:white;border-color:var(--teal)}
+.o.r{border-color:var(--green);background:#edf7f1}
+.o.r i{background:var(--green);color:white;border-color:var(--green)}
+.o.w{border-color:var(--red);background:#fbf0ef}
+.o.w i{background:var(--red);color:white;border-color:var(--red)}
+.e{border-right:4px solid var(--gold);background:var(--goldbg);border-radius:12px;padding:12px 15px;margin-top:18px;line-height:2}
+.e small{display:block;color:var(--muted);margin-top:5px}
+.navrow{display:flex;justify-content:space-between;gap:12px;margin:17px 0}
+.navrow button{min-width:118px}
+.sheet-wrap{margin-top:20px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:15px 17px;box-shadow:var(--shadow2)}
+.sheet-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;font-weight:800;font-size:.85rem}
+.sheet-legend{display:flex;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:.68rem;font-weight:500}
+.legend-dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-left:4px;background:#dce4e9}
+.legend-dot.answered{background:var(--navy)}
+.legend-dot.current{background:var(--gold)}
+.sheet{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px;justify-items:center}
+.sheet button{width:100%;max-width:48px;height:42px;border-radius:12px;padding:0;background:#f3f6f8;border-color:#e6ecef;font-size:.83rem;font-weight:800}
+.sheet .done{background:var(--navy);color:white;border-color:var(--navy)}
+.sheet .r{background:var(--green);color:white;border-color:var(--green)}
+.sheet .w{background:var(--red);color:white;border-color:var(--red)}
+.sheet .cur{box-shadow:0 0 0 3px rgba(201,164,91,.35);border-color:var(--gold)}
+.report-hero{background:linear-gradient(120deg,#14283f,#1d4058 65%,#087e78);color:white;border-radius:25px;padding:24px;text-align:center;box-shadow:var(--shadow);margin-bottom:17px}
+.report-hero .eyebrow{justify-content:center}
+.score-ring{width:158px;height:158px;margin:16px auto 10px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--gold) var(--score),rgba(255,255,255,.16) 0);position:relative}
+.score-ring:before{content:"";position:absolute;inset:9px;border-radius:50%;background:#1b3a51}
+.score-inner{position:relative;z-index:1}
+.big{font-size:2.65rem;line-height:1.2;font-weight:900;color:#fff}
+.score-unit{font-size:.75rem;color:rgba(255,255,255,.7)}
+.report-subtitle{color:rgba(255,255,255,.78);font-size:.86rem}
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:15px 0}
+.stat-card{background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:13px 8px;text-align:center;box-shadow:var(--shadow2)}
+.stat-number{font-size:1.35rem;font-weight:900;line-height:1.4}
+.stat-label{font-size:.7rem;color:var(--muted)}
+.stat-card.correct .stat-number{color:var(--green)}
+.stat-card.wrong .stat-number{color:var(--red)}
+.stat-card.blank .stat-number{color:var(--muted)}
+.subject-panel{background:var(--surface);border:1px solid var(--line);border-radius:19px;padding:19px;box-shadow:var(--shadow2)}
+.subject-panel h3{margin:0 0 14px;font-size:.95rem}
+.subject-row{margin:13px 0}
+.subject-top{display:flex;justify-content:space-between;gap:10px;font-size:.8rem;font-weight:700;margin-bottom:5px}
+.subject-top span:last-child{color:var(--muted);font-weight:600}
+.bar{height:9px;background:#edf1f3;border-radius:20px;overflow:hidden}
+.bar b{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,var(--teal),#5ab9aa)}
+.report-actions{display:flex;flex-wrap:wrap;gap:10px;margin:17px 0}
+.report-actions button{flex:1}
+@media(max-width:600px){
+ main{width:min(100% - 24px,900px);padding:15px 0 38px}
+ .brandbar{margin-bottom:17px}
+ .brandicon{width:40px;height:40px}
+ .brandtag{font-size:.68rem;padding:4px 9px}
+ .hero{border-radius:22px;padding:24px 20px;margin-bottom:17px}
+ .mode-grid{gap:10px}
+ .mode-card{padding:16px;min-height:169px;border-radius:17px}
+ .mode-title{font-size:.96rem}
+ .mode-desc{font-size:.72rem}
+ .best-card{padding:12px 14px}
+ .q{padding:19px 15px;border-radius:18px}
+ .q h2{font-size:1.02rem}
+ .o{padding:11px 11px;gap:10px;min-height:54px}
+ .o i{width:31px;height:31px}
+ .navrow button{min-width:0;flex:1;padding:10px 8px}
+ .sheet-wrap{padding:13px}
+ .sheet{gap:7px}
+ .sheet button{height:39px}
+ .sheet-legend{gap:7px}
+ .score-ring{width:140px;height:140px}
+ .stats-grid{gap:7px}
+}
+@media(max-width:370px){.mode-grid{grid-template-columns:1fr}.mode-card{min-height:140px}.sheet{gap:5px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+</style></head><body><main id="m"></main><script>
+const Q=[["در تقسیم علوم بر اساس نیازها، کدام مورد دربارهٔ نیازهای متعالی درست است؟", ["تقدم زمانی دارند.", "تقدم رتبی دارند.", "تقدم زمانی و رتبی دارند.", "تابع ترجیح فردی‌اند."], 1, "نیاز حیاتی تقدم زمانی و نیاز متعالی تقدم رتبی دارد.", "تحول ۴۰"], ["کدام گزاره با مبانی ارزش‌شناختی تربیت سازگار است؟", ["ارزش‌های معتبر همگی هم‌مرتبه‌اند.", "اعتبار ارزش‌ها از توافق جمعی است.", "ارزش‌ها ریشه در واقعیت و مراتب دارند.", "ثبات ارزش مانع تنوع مصادیق است."], 2, "ارزش‌ها واقع‌بنیاد و دارای مراتب‌اند.", "تحول ۷۶"], ["دربارهٔ حساسیت به نظارت و مهارت اجتماعی کدام درست است؟", ["حساسیت پیامد مستقیم ضعف مهارت است.", "فرد ماهر نیز ممکن است حساس باشد.", "آموزش مهارت برای رفع حساسیت کافی است.", "حساسیت و اجتناب اجتماعی یکسان‌اند."], 1, "داشتن مهارت مانع حساسیت به داوری دیگران نیست.", "آسیب ۱۱۲"], ["کدام ویژگی در سبک اسنادی منفی دیده نمی‌شود؟", ["درونی دانستن علت", "پایدار دانستن علت", "اختصاصی دانستن علت", "فراگیر دانستن علت"], 2, "در سبک منفی، علت شکست درونی، پایدار و فراگیر است.", "آسیب ۱۴۸"], ["کدام مورد جزء رویه‌های کلاس محسوب نمی‌شود؟", ["نحوهٔ تحویل تکالیف", "ترتیب خروج از کلاس", "شیوهٔ اجازه گرفتن", "محل استقرار تجهیزات"], 3, "محل تجهیزات به سازماندهی فیزیکی مربوط است.", "مدیریت ۴"], ["در نظریهٔ خودتعیین‌گری، خودمختاری بیشتر بر چه دلالت دارد؟", ["بی‌نیازی از کمک دیگران", "تسلط بر انجام تکلیف", "پیوند عاطفی با دیگران", "احساس انتخاب و خودآغازگری"], 3, "خودمختاری با استقلال کامل یکی نیست.", "مدیریت ۶۷"], ["راهبرد مورد نظر خانم کاظمی کدام است؟", ["کار در جهت عکس", "الگویابی", "حدس و آزمایش", "رسم جدول"], 0, "از حاصل شروع و هر عمل وارونه می‌شود.", "ریاضی ۵۸"], ["هدف اصلی فعالیت خانم مرادی کدام است؟", ["رسم دقیق شکل‌ها", "تشخیص ویژگی‌های شکل‌ها", "نام‌گذاری سریع شکل‌ها", "محاسبهٔ محیط شکل‌ها"], 1, "ویژگی‌ها، نه جهت شکل، مبنای دسته‌بندی است.", "ریاضی ۴۰"], ["از دیدگاه روسو، چرا واژه‌آموزیِ جدا از شناخت موضوع ناکارآمد است؟", ["دانستن لفظ جای دانش را می‌گیرد.", "پرورش حافظهٔ کلامی را مختل می‌کند.", "رشد دستوری زبان را متوقف می‌کند.", "معرفت را به نوع زبانی محدود می‌کند."], 0, "دانستن واژه همان دانستن موضوع نیست.", "فارسی ۸۵"], ["در تکلیف ابدال آغازین، کودک چه کاری انجام می‌دهد؟", ["واج آغازین واژه را حذف می‌کند.", "واژه‌های هم‌آغاز را پیدا می‌کند.", "آغازه‌های هجاها را جابه‌جا می‌کند.", "جای هجاهای واژه را عوض می‌کند."], 2, "صداهای آغازین جابه‌جا می‌شوند، نه کل هجا.", "فارسی ۱۳۰"], ["کدام مورد از مزایای رویکرد زمینه‌محور است؟", ["تفکیک دقیق حوزه‌های درسی", "تمرکز بر حفظ اصطلاحات علمی", "محدود کردن یادگیری به کتاب", "پیوند دادن حوزه‌های برنامهٔ درسی"], 3, "زمینهٔ واقعی، درس‌ها را به هم پیوند می‌دهد.", "علوم ۱۵۷"], ["کدام عبارت دربارهٔ مهارت مشاهده نادرست است؟", ["جدا از سایر مهارت‌ها انجام می‌شود.", "با حواس گوناگون صورت می‌گیرد.", "می‌تواند همراه استفاده از ابزار باشد.", "می‌تواند با ثبت داده‌ها همراه شود."], 0, "مشاهده همراه مهارت‌های دیگر به کار می‌رود.", "علوم ۱۹۳"]],P="خانم کاظمی و خانم مرادی، آموزگاران پایهٔ سوم، دربارهٔ طرح درس خود گفت‌وگو می‌کنند. خانم کاظمی می‌گوید: «این مسئله را انتخاب کرده‌ام: سارا نیمی از مهره‌هایش را به برادرش داد، سپس سه مهره هدیه گرفت و اکنون ده مهره دارد. او در آغاز چند مهره داشته است؟ می‌خواهم دانش‌آموزان از وضعیت پایانی شروع کنند و هر عمل را وارونه کنند. فقط رسیدن به عدد درست کافی نیست؛ باید دلیل هر گام را بگویند.» خانم مرادی می‌گوید: «من در درس شکل‌ها مشکل دیگری دارم. وقتی مربع را می‌چرخانم، بعضی آن را مربع نمی‌دانند. می‌خواهم کارت‌هایی با اندازه‌ها و جهت‌های گوناگون به گروه‌ها بدهم. آنها با خط‌کش و گونیا ضلع‌ها و گوشه‌ها را بررسی می‌کنند و دربارهٔ دسته‌بندی خود دلیل می‌آورند. معیار دسته‌بندی را از ابتدا نمی‌گویم تا خودشان به آن برسند.»",N="۱",S=["معلم تحول‌آفرین","آسیب‌شناسی","مدیریت کلاس","ریاضی","فارسی","علوم تجربی"],L=["الف","ب","ج","د"],K="aslah"+N;
+const fa=n=>String(n).replace(/\d/g,d=>"۰۱۲۳۴۵۶۷۸۹"[d]);
+let mode,A={},i=0,list,end,done,tm;const m=document.getElementById("m");
+const head=`<div class="brandbar"><div class="brandmark"><div class="brandicon">ا</div><div class="brandname">سامانه شبیه‌ساز اصلح<small>آمادگی حرفه‌ای برای آزمون</small></div></div><div class="brandtag">نسخه تمرینی</div></div>`;
+function home(){clearInterval(tm);let best;try{best=localStorage.getItem(K)}catch(e){}
+m.innerHTML=head+`<section class="hero"><span class="eyebrow">ASLAH EXAM SIMULATOR</span><h1>شبیه‌ساز آزمون اصلح</h1><p>تمرین هدفمند، سنجش آمادگی و شناخت نقاط قوت و ضعف</p><div class="hero-meta"><span class="meta-pill">روز ${N}</span><span class="meta-pill">۱۲ سؤال</span><span class="meta-pill">۶ حیطه درسی</span></div></section>
+<div class="section-label">شیوه شرکت در آزمون را انتخاب کنید</div>
+<div class="mode-grid">
+<button class="mode-card" onclick="start('t')"><span class="mode-icon">✎</span><span class="mode-title">حالت تمرین</span><span class="mode-desc">پاسخ‌گویی همراه با مشاهده فوری پاسخ صحیح و توضیحات</span><span class="mode-action">شروع تمرین ←</span></button>
+<button class="mode-card exam" onclick="start('x')"><span class="mode-icon">◷</span><span class="mode-title">آزمون زمان‌دار</span><span class="mode-desc">۱۴ دقیقه فرصت پاسخ‌گویی و دریافت کارنامه در پایان</span><span class="mode-action">شروع آزمون ←</span></button>
+</div>`+(best?`<div class="best-card"><div>بهترین نتیجه ثبت‌شده<small>عملکرد قبلی شما در این آزمون</small></div><div class="best-score">${fa(best)} <small>از ۱۲</small></div></div>`:"")
+}
+function start(x,only){mode=x;A={};i=0;done=false;list=only||Q.map((_,n)=>n);clearInterval(tm);if(x=="x"){end=Date.now()+840000;tm=setInterval(tick,500)}show()}
+function tick(){const s=Math.max(0,Math.round((end-Date.now())/1000)),c=document.getElementById("c");if(c)c.textContent=fa(Math.floor(s/60)+":"+String(s%60).padStart(2,"0"));if(!s)finish()}
+const seen=n=>A[n]!==undefined&&(mode=="t"||done);
+function show(){const n=list[i],q=Q[n],v=seen(n),answered=list.filter(x=>A[x]!==undefined).length,pct=Math.round((i+1)*100/list.length);
+m.innerHTML=`<div class="examtop"><button class="exitbtn" onclick="${done?'report()':'home()'}">‹ ${done?'بازگشت به کارنامه':'خروج از آزمون'}</button>${mode=="x"&&!done?`<span class="timer" id="c"></span>`:`<span class="mode-label">${done?'مرور پاسخ‌ها':mode=="t"?'حالت تمرین':'آزمون'}</span>`}</div>
+<div class="progress-card"><div class="progress-head"><strong>سؤال ${fa(i+1)} از ${fa(list.length)}</strong><span>${fa(answered)} پاسخ ثبت‌شده</span></div><div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div></div>
+<div class="q"><div class="question-kicker"><span class="s">${S[n>>1]}</span><span style="font-size:.75rem;color:var(--muted)">سؤال ${fa(n+1)}</span></div>${n==6||n==7?`<details open><summary>مشاهده متن موقعیت</summary>${P}</details>`:""}<h2>${q[0]}</h2>
+${q[1].map((o,k)=>`<button class="o ${v?(k==q[2]?'r':A[n]==k?'w':''):A[n]===k?'sel':''}" onclick="pick(${k})"><i>${L[k]}</i><span>${o}</span></button>`).join("")}
+${v||done?`<div class="e">پاسخ صحیح: ${L[q[2]]}. ${q[3]}<small>مرجع: ${q[4]}</small></div>`:""}</div>
+<div class="navrow"><button onclick="go(${i-1})" ${i?'':'disabled'}>→ قبلی</button>${i<list.length-1?`<button class="p" onclick="go(${i+1})">سؤال بعدی ←</button>`:done?'':'<button class="p" onclick="finish()">ثبت و مشاهده کارنامه</button>'}</div>
+<div class="sheet-wrap"><div class="sheet-head"><span>پاسخ‌برگ آزمون</span><span class="sheet-legend"><span><i class="legend-dot"></i>بدون پاسخ</span><span><i class="legend-dot answered"></i>پاسخ‌داده</span><span><i class="legend-dot current"></i>جاری</span></span></div><div class="sheet">${list.map((x,j)=>`<button class="${seen(x)?(A[x]==Q[x][2]?'r':'w'):A[x]!==undefined?'done':''} ${j==i?'cur':''}" onclick="go(${j})">${fa(x+1)}</button>`).join("")}</div></div>`;if(mode=="x"&&!done)tick()}
+
+function go(j){i=j;show()}
+function pick(k){const n=list[i];if(done||seen(n))return;A[n]=k;show()}
+function finish(){clearInterval(tm);done=true;const ok=list.filter(n=>A[n]==Q[n][2]).length;if(list.length==12){try{if(ok>(+localStorage.getItem(K)||0))localStorage.setItem(K,ok)}catch(e){}}report()}
+function report(){const bad=list.filter(n=>A[n]!=Q[n][2]),ok=list.length-bad.length,blank=list.filter(n=>A[n]===undefined).length,score=Math.round(ok*100/list.length);
+m.innerHTML=head+`<section class="report-hero"><span class="eyebrow">EXAM PERFORMANCE</span><div class="score-ring" style="--score:${score}%"><div class="score-inner"><div class="big">${fa(score)}٪</div><div class="score-unit">درصد عملکرد</div></div></div><div class="report-subtitle">${fa(ok)} پاسخ صحیح از ${fa(list.length)} سؤال · بدون نمره منفی</div></section>
+<div class="stats-grid"><div class="stat-card correct"><div class="stat-number">${fa(ok)}</div><div class="stat-label">پاسخ صحیح</div></div><div class="stat-card wrong"><div class="stat-number">${fa(bad.length-blank)}</div><div class="stat-label">پاسخ غلط</div></div><div class="stat-card blank"><div class="stat-number">${fa(blank)}</div><div class="stat-label">بدون پاسخ</div></div></div>
+<div class="subject-panel"><h3>تحلیل عملکرد در حیطه‌های درسی</h3>${S.map((s,c)=>{const g=list.filter(n=>n>>1==c);if(!g.length)return"";const r=g.filter(n=>A[n]==Q[n][2]).length;return`<div class="subject-row"><div class="subject-top"><span>${s}</span><span>${fa(r)} از ${fa(g.length)}</span></div><div class="bar"><b style="width:${r*100/g.length}%"></b></div></div>`}).join("")}</div>
+<div class="report-actions"><button onclick="i=0;show()">مرور پاسخ‌ها</button>${bad.length?`<button class="p" onclick="start('t',[${bad}])">تمرین دوباره غلط‌ها</button>`:''}</div><button style="width:100%" onclick="home()">بازگشت به صفحه اصلی</button>`;scrollTo(0,0)}
+home()</script></body></html>
