@@ -13,7 +13,13 @@ function show(k){current=k;for(const t of ['a','d'])document.getElementById(t).c
 const main=document.querySelector('main'),shell=document.getElementById('examShell'),frame=document.getElementById('examFrame');
 function openExam(e){if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();const link=e.currentTarget;document.getElementById('examLabel').textContent=link.querySelector('b').textContent;frame.src=link.href;main.hidden=true;shell.hidden=false;history.pushState({exam:true,track:current},'','#exam');window.scrollTo(0,0);}
 function closeExam(){shell.hidden=true;main.hidden=false;frame.removeAttribute('src');window.scrollTo(0,0);}
-function requestExit(){if(!confirm('از آزمون خارج می‌شوید؟ پاسخ‌های ثبت‌شده در این نوبت ممکن است از دست بروند.'))return;if(history.state&&history.state.exam)history.back();else closeExam();}
+function requestExit(){
+// Only warn while a question session is open, not on the exam's start page.
+let active=false;
+try{const doc=frame.contentDocument;active=!!(doc && doc.querySelector('.examtop') && !doc.querySelector('.report-hero'));}catch(e){active=true;}
+if(active&&!confirm('از آزمون خارج می‌شوید؟ پاسخ‌های این نوبت ممکن است از دست بروند.'))return;
+if(history.state&&history.state.exam)history.back();else closeExam();
+}
 document.getElementById('backToList').addEventListener('click',requestExit);
 window.addEventListener('popstate',e=>{if(!shell.hidden)closeExam();if(e.state&&e.state.track)show(e.state.track);});
 // Opening the index directly must always show the catalogue.
